@@ -1,13 +1,18 @@
+[[mgr.prepend_keymap]]
+on   = "<C-n>"
+for  = "windows"
+run  = 'shell "pwsh.exe" --block'
+desc = "Open PowerShell here"
+
 [[input.prepend_keymap]]
 on   = "<Esc>"
 run  = "close"
 desc = "Cancel input"
 
 [[mgr.prepend_keymap]]
-on   = "<C-n>"
-for  = "windows"
-run  = 'shell "pwsh.exe" --block'
-desc = "Open PowerShell here"
+on   = [ "g", "c" ]
+run  = "cd C:"
+desc = "Switch to C drive"
 
 [[mgr.prepend_keymap]]
 on   = [ "g", "d" ]
@@ -15,14 +20,14 @@ run  = "cd D:"
 desc = "Switch to D drive"
 
 [[mgr.prepend_keymap]]
-on   = [ "g", "c" ]
-run  = "cd C:"
-desc = "Switch to C drive"
-
+on = [ "J" ]
+run = "arrow 4"
+desc = "arrow 4"
 
 [[mgr.prepend_keymap]]
-on  = "M"
-run = "plugin mount"
+on = [ "K" ]
+run = "arrow -4"
+desc = "arrow -4"
 
 
 [[mgr.prepend_keymap]]
@@ -49,4 +54,9 @@ desc = "Archive selected files (compression level)"
 on   = [ "c", "a", "u" ]
 run  = "plugin compress -phl"
 desc = "Archive selected files (password+header+level)"
+
+
+[[mgr.prepend_keymap]]
+on  = "M"
+run = "plugin mount"
 
